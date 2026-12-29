@@ -224,4 +224,4 @@ Ver la lista completa en el [README en inglés](README.md#references).
 
 **aespejolobo-rgb** · [GitHub](https://github.com/aespejolobo-rgb)
 
-Publicado bajo la [licencia MIT](LICENSE). Solo para investigación y docencia; no apto para diagnóstico clínico.
+Publicado bajo la [licencia MIT](LICENSE). Solo para investigación y docencia; no apto para diagnóstico clínico
